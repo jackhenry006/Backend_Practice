@@ -3,6 +3,7 @@ const NotesModel = require("./models/notes.model");
 const connectDB = require("./config/db");
 const notesRoute = require("./routes/notes.route");
 const app = express();
+const cors = require("cors");
 connectDB();
 
 app.get("/", (req, res) => {
